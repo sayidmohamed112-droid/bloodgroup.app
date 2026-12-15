@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloodCare - Blood Group Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">❤</span> BloodCare
+        </a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#groups">Blood Groups</a>
+            <a href="#donate">Donate Blood</a>
+            <a href="#request">Request Blood</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <a href="#donate" class="nav-btn">Become a Donor</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">SAVE LIVES • DONATE BLOOD</span>
+        <h1>Donate Blood,<br><span>Save A Life.</span></h1>
+        <p>
+            Your blood donation can give someone another chance
+            at life. Join our blood donor community today.
+        </p>
+        <div class="hero-buttons">
+            <a href="#donate" class="btn primary">Donate Blood</a>
+            <a href="#request" class="btn secondary">Request Blood</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=900&q=85"
+             alt="Blood donation">
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section class="stats">
+    <div class="stat-box">
+        <h2 id="donorCount">0</h2>
+        <p>Registered Donors</p>
+    </div>
+    <div class="stat-box">
+        <h2 id="requestCount">0</h2>
+        <p>Blood Requests</p>
+    </div>
+    <div class="stat-box">
+        <h2>8</h2>
+        <p>Blood Groups</p>
+    </div>
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Emergency Support</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=85"
+             alt="Medical blood donation team">
+    </div>
+    <div class="about-content">
+        <span class="tag">ABOUT BLOODCARE</span>
+        <h2>Connecting Blood Donors With People In Need</h2>
+        <p>
+            BloodCare is a blood group management platform designed
+            to connect blood donors, patients and healthcare centers.
+            Our mission is to make blood donation easier and help
+            people find compatible blood donors.
+        </p>
+        <ul>
+            <li>✓ Donor registration</li>
+            <li>✓ Blood request management</li>
+            <li>✓ Blood group information</li>
+            <li>✓ Emergency blood requests</li>
+        </ul>
+        <a href="#contact" class="btn primary">Contact Us</a>
+    </div>
+</section>
+
+<!-- BLOOD GROUPS -->
+<section class="section groups-section" id="groups">
+    <div class="section-heading">
+        <span class="tag">BLOOD TYPES</span>
+        <h2>Available Blood Groups</h2>
+        <p>Learn about the eight main blood groups.</p>
+    </div>
+
+    <div class="group-grid">
+        <div class="group-card"><span>A+</span><h3>Blood Group A+</h3><p>A positive blood type.</p></div>
+        <div class="group-card"><span>A-</span><h3>Blood Group A-</h3><p>A negative blood type.</p></div>
+        <div class="group-card"><span>B+</span><h3>Blood Group B+</h3><p>B positive blood type.</p></div>
+        <div class="group-card"><span>B-</span><h3>Blood Group B-</h3><p>B negative blood type.</p></div>
+        <div class="group-card"><span>AB+</span><h3>Blood Group AB+</h3><p>AB positive blood type.</p></div>
+        <div class="group-card"><span>AB-</span><h3>Blood Group AB-</h3><p>AB negative blood type.</p></div>
+        <div class="group-card"><span>O+</span><h3>Blood Group O+</h3><p>O positive blood type.</p></div>
+        <div class="group-card"><span>O-</span><h3>Blood Group O-</h3><p>O negative blood type.</p></div>
+    </div>
+</section>
+
+<!-- DONOR REGISTRATION -->
+<section class="section form-section" id="donate">
+    <div class="section-heading">
+        <span class="tag">JOIN OUR COMMUNITY</span>
+        <h2>Donor Registration</h2>
+        <p>Register your information to become a blood donor.</p>
+    </div>
+
+    <form id="donorForm" class="main-form">
+        <div class="form-grid">
+            <input type="text" id="donorName" placeholder="Full Name" required>
+            <input type="tel" id="donorPhone" placeholder="Phone Number" required>
+            <input type="email" id="donorEmail" placeholder="Email Address" required>
+            <select id="donorBlood" required>
+                <option value="">Select Blood Group</option>
+                <option>A+</option><option>A-</option>
+                <option>B+</option><option>B-</option>
+                <option>AB+</option><option>AB-</option>
+                <option>O+</option><option>O-</option>
+            </select>
+            <input type="number" id="donorAge" placeholder="Age" min="18" max="65" required>
+            <input type="text" id="donorLocation" placeholder="Your Location" required>
+        </div>
+        <button type="submit" class="btn primary">Register as Donor</button>
+        <p id="donorMessage" class="message"></p>
+    </form>
+</section>
+
+<!-- BLOOD REQUEST -->
+<section class="section request-section" id="request">
+    <div class="section-heading">
+        <span class="tag">NEED BLOOD?</span>
+        <h2>Request Blood</h2>
+        <p>Submit a request for the blood group you need.</p>
+    </div>
+
+    <form id="requestForm" class="main-form">
+        <div class="form-grid">
+            <input type="text" id="patientName" placeholder="Patient Name" required>
+            <input type="tel" id="patientPhone" placeholder="Contact Phone" required>
+            <select id="requestBlood" required>
+                <option value="">Required Blood Group</option>
+                <option>A+</option><option>A-</option>
+                <option>B+</option><option>B-</option>
+                <option>AB+</option><option>AB-</option>
+                <option>O+</option><option>O-</option>
+            </select>
+            <input type="number" id="bloodUnits" placeholder="Units Required" min="1" required>
+            <input type="text" id="hospitalName" placeholder="Hospital Name" required>
+            <select id="urgency" required>
+                <option value="">Select Urgency</option>
+                <option>Normal</option>
+                <option>Urgent</option>
+                <option>Emergency</option>
+            </select>
+        </div>
+        <textarea id="requestDetails" placeholder="Additional information..." rows="4"></textarea>
+        <button type="submit" class="btn primary">Submit Blood Request</button>
+        <p id="requestMessage" class="message"></p>
+    </form>
+</section>
+
+<!-- INVENTORY -->
+<section class="section inventory-section" id="inventory">
+    <div class="section-heading">
+        <span class="tag">MANAGEMENT</span>
+        <h2>Blood Inventory</h2>
+        <p>Registered donors by blood group.</p>
+    </div>
+    <div class="inventory-grid" id="inventoryGrid"></div>
+    <p class="notice">
+        Note: This is a demonstration of registered donor counts,
+        not verified blood stock or medically confirmed availability.
+    </p>
+</section>
+
+<!-- WHY DONATE -->
+<section class="why-section">
+    <div class="section-heading">
+        <span class="tag">MAKE A DIFFERENCE</span>
+        <h2>Why Donate Blood?</h2>
+    </div>
+    <div class="why-grid">
+        <div class="why-card">
+            <div class="why-icon">❤</div>
+            <h3>Save Lives</h3>
+            <p>Your donation can help patients who need blood.</p>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">✚</div>
+            <h3>Help Patients</h3>
+            <p>Support accident victims and people undergoing treatment.</p>
+        </div>
+        <div class="why-card">
+            <div class="why-icon">🤝</div>
+            <h3>Support Community</h3>
+            <p>Build a stronger community through blood donation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="section-heading">
+        <span class="tag">GET IN TOUCH</span>
+        <h2>Contact BloodCare</h2>
+        <p>Contact us for information and assistance.</p>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <span>📍</span>
+            <h3>Location</h3>
+            <p>Somalia</p>
+        </div>
+        <div class="contact-card">
+            <span>📞</span>
+            <h3>Phone</h3>
+            <p>+252 61 000 0000</p>
+        </div>
+        <div class="contact-card">
+            <span>✉</span>
+            <h3>Email</h3>
+            <p>bloodcare.management@gmail.com</p>
+        </div>
+    </div>
+
+    <div class="contact-bottom">
+        <h3>Have a Question?</h3>
+        <p>Send us an email and our team will assist you.</p>
+        <a class="btn primary"
+           href="mailto:bloodcare.management@gmail.com">
+           Send Email
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <a href="#home" class="footer-logo">❤ BloodCare</a>
+    <p>Connecting Donors. Saving Lives.</p>
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#donate">Donate</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <p class="copyright">
+        © 2026 BloodCare Blood Group Management System. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+// Save donor information in browser storage
+const donorForm = document.getElementById("donorForm");
+
+function getData(key) {
+    return JSON.parse(localStorage.getItem(key) || "[]");
+}
+
+function saveData(key, data) {
+    localStorage.setItem(key, JSON.stringify(data));
+}
+
+donorForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const donor = {
+        name: document.getElementById("donorName").value,
+        phone: document.getElementById("donorPhone").value,
+        email: document.getElementById("donorEmail").value,
+        blood: document.getElementById("donorBlood").value,
+        age: document.getElementById("donorAge").value,
+        location: document.getElementById("donorLocation").value
+    };
+
+    let donors = getData("bloodcareDonors");
+    donors.push(donor);
+    saveData("bloodcareDonors", donors);
+
+    document.getElementById("donorMessage").textContent =
+        "Registration successful! Thank you for becoming a donor.";
+
+    donorForm.reset();
+    updateDashboard();
+});
+
+// Save blood requests
+const requestForm = document.getElementById("requestForm");
+
+requestForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const request = {
+        name: document.getElementById("patientName").value,
+        phone: document.getElementById("patientPhone").value,
+        blood: document.getElementById("requestBlood").value,
+        units: document.getElementById("bloodUnits").value,
+        hospital: document.getElementById("hospitalName").value,
+        urgency: document.getElementById("urgency").value,
+        details: document.getElementById("requestDetails").value
+    };
+
+    let requests = getData("bloodcareRequests");
+    requests.push(request);
+    saveData("bloodcareRequests", requests);
+
+    document.getElementById("requestMessage").textContent =
+        "Your blood request has been submitted successfully.";
+
+    requestForm.reset();
+    updateDashboard();
+});
+
+// Dashboard and inventory
+function updateDashboard() {
+    const donors = getData("bloodcareDonors");
+    const requests = getData("bloodcareRequests");
+
+    document.getElementById("donorCount").textContent = donors.length;
+    document.getElementById("requestCount").textContent = requests.length;
+
+    const groups = ["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"];
+    const inventory = document.getElementById("inventoryGrid");
+
+    inventory.innerHTML = groups.map(group => {
+        const count = donors.filter(d => d.blood === group).length;
+        return `
+            <div class="inventory-card">
+                <span>${group}</span>
+                <h3>${count}</h3>
+                <p>Registered Donors</p>
+            </div>
+        `;
+    }).join("");
+}
+
+updateDashboard();
+</script>
+
+</body>
+</html>
